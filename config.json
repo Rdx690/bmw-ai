@@ -1,0 +1,17 @@
+{
+  "AUTO_VIEW_STATUS": "true",
+  "AUTO_LIKE_STATUS": "true",
+  "AUTO_RECORDING": "true",
+  "AUTO_LIKE_EMOJI": ["💥", "👍", "😍", "💗", "🎈", "🎉", "🥳", "😎", "🚀", "🔥"],
+  "PREFIX": ".",
+  "MAX_RETRIES": 3,
+  "GROUP_INVITE_LINK": "",
+  "ADMIN_LIST_PATH": "./admin.json",
+  "IMAGE_PATH": "./dyby.png",
+  "NEWSLETTER_JID": "120363421562914957",
+  "NEWSLETTER_MESSAGE_ID": "428",
+  "OTP_EXPIRY": 300000,
+  "NEWS_JSON_URL": "",
+  "OWNER_NUMBER": "916909950582",
+  "CHANNEL_LINK": "https://whatsapp.com/channel/0029VbBVg1T89inpO324342P"
+}
